@@ -1,99 +1,142 @@
+<!--
+  Alen Elias Cherian — GitHub Profile
+  Built around curiosity, shipping, and making useful things.
+-->
+
 <div align="center">
 
-```
-   █████╗ ██╗     ███████╗███╗   ██╗    ███████╗██╗     ██╗ █████╗ ███████╗
-  ██╔══██╗██║     ██╔════╝████╗  ██║    ██╔════╝██║     ██║██╔══██╗██╔════╝
-  ███████║██║     █████╗  ██╔██╗ ██║    █████╗  ██║     ██║███████║███████╗
-  ██╔══██║██║     ██╔══╝  ██║╚██╗██║    ██╔══╝  ██║     ██║██╔══██║╚════██║
-  ██║  ██║███████╗███████╗██║ ╚████║    ███████╗███████╗██║██║  ██║███████║
-  ╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═══╝    ╚══════╝╚══════╝╚═╝╚═╝  ╚═╝╚══════╝
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ALEN%20ELIAS&fontSize=58&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20KERALA%2C%20INDIA&descAlignY=58&descSize=18&color=0:0f172a,100:0891b2&fontColor=f8fafc&descColor=67e8f9&animation=fadeIn" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Full-Stack+Developer+from+Kerala;I+build+things+%26+break+things;...then+I+fix+them)](https://github.com/alenelias123)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=22D3EE&center=true&vCenter=true&width=640&lines=I+turn+ideas+into+working+software.;Building+across+the+stack.;Exploring+AI+agents+and+automation.;Learning+by+shipping.)](https://github.com/alenelias123)
+
+[![LinkedIn](https://img.shields.io/badge/Let%E2%80%99s+connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alen-elias-bb3812327/)
+[![Portfolio](https://img.shields.io/badge/Explore+my+work-111827?style=for-the-badge&logo=github&logoColor=67e8f9)](https://github.com/alenelias123?tab=repositories)
 
 </div>
 
----
+## `whoami`
 
-### `> cat about_me.txt`
-
-```js
-const alen = {
-  name         : "Alen Elias Cherian",
-  role         : "Full-Stack Developer",
-  location     : "Kerala, India 🇮🇳",
-  currentFocus : "building things & breaking things (then fixing them)",
-
-};
+```text
+$name     Alen Elias Cherian
+$location Kerala, India
+$focus    Full-stack development, AI agents, and practical automation
+$motto    Build it. Break it. Understand it. Improve it.
 ```
 
----
+I enjoy building software that solves real problems and experimenting with systems until the unfamiliar becomes intuitive.
 
-### `> ./run projects.sh`
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔭 Currently exploring
+
+- Multi-agent developer tools and orchestration
+- Useful AI-assisted workflows
+- Community and emergency-response technology
+- Fast, accessible web experiences
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ What I value
+
+- Clean, maintainable solutions
+- Small feedback loops
+- Products that create real utility
+- Learning through active building
+
+</td>
+</tr>
+</table>
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧩 [AgentCLI](https://github.com/alenelias123/multi-agent-harness)
+
+A Python command-line harness for working with multiple AI agents.
+
+`AI Agents` `Python` `Automation`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌊 [VellamUndo](https://github.com/alenelias123/VellamUndo)
+
+A community-focused flood reporting and emergency navigation platform for Kerala.
+
+`TypeScript` `Community` `Emergency Response`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 [externus3](https://github.com/alenelias123/externus3)
+
+A Next.js web experience exploring modern, responsive interfaces.
+
+`Next.js` `JavaScript` `Web`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 [Compliment Generator](https://github.com/alenelias123/Compliment-Generator)
+
+A playful notebook project for generating compliments.
+
+`Python` `Jupyter Notebook` `Fun`
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
 [![AgentCLI](https://github-readme-stats.vercel.app/api/pin/?username=alenelias123&repo=multi-agent-harness&theme=tokyonight&hide_border=true)](https://github.com/alenelias123/multi-agent-harness)
 [![VellamUndo](https://github-readme-stats.vercel.app/api/pin/?username=alenelias123&repo=VellamUndo&theme=tokyonight&hide_border=true)](https://github.com/alenelias123/VellamUndo)
 
-[![Compliment-Generator](https://github-readme-stats.vercel.app/api/pin/?username=alenelias123&repo=Compliment-Generator&theme=tokyonight&hide_border=true)](https://github.com/alenelias123/Compliment-Generator)
-[![externus3](https://github-readme-stats.vercel.app/api/pin/?username=alenelias123&repo=externus3&theme=tokyonight&hide_border=true)](https://github.com/alenelias123/externus3)
-
 </div>
 
-| Project | |
-|---|---|
-| [**AgentCLI**](https://github.com/alenelias123/multi-agent-harness) | multi-agent dev CLI · `Python` |
-| [**VellamUndo**](https://github.com/alenelias123/VellamUndo) | `TypeScript` |
-| [**Subscription Management System**](https://github.com/alenelias123?tab=repositories) | <!-- TODO: replace link with the repo URL, add stack --> |
-| [**Compliment-Generator**](https://github.com/alenelias123/Compliment-Generator) | `Jupyter Notebook` |
-| [**externus3**](https://github.com/alenelias123/externus3) · [externus.in](https://externus.in) | `Next.js` |
+## Engineering in public
 
 <div align="center">
 
-📌 **[View all repositories →](https://github.com/alenelias123?tab=repositories)**
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=alenelias123&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alenelias123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=alenelias123&theme=tokyonight&hide_border=true)](https://github.com/alenelias123)
 
 </div>
 
----
+## Technology playground
 
-### `> git log --stats --graph`
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,nextjs,react,nodejs,html,css,git,github,unity&perline=11" />
+</p>
 
-<div align="center">
+## Open a channel
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alenelias123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alenelias123&layout=compact&theme=tokyonight&hide_border=true)
+<p>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=alenelias123&theme=tokyonight&hide_border=true)
+`Building something interesting?` <strong>Let's talk.</strong>
 
-</div>
+- 🔗 [LinkedIn](https://www.linkedin.com/in/alen-elias-bb3812327/)
+- 💻 [GitHub](https://github.com/alenelias123)
+- 🌐 [externus.in](https://externus.in)
 
----
-
-### `> cat contact.txt`
-
-```
-┌─ contact.txt ────────────────────────────────────────────
-│  LinkedIn : linkedin.com/in/alen-elias-bb3812327
-│  Status   : Open to interesting projects & collaborations 🚀
-└──────────────────────────────────────────────────────────
-```
+</p>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alen-elias-bb3812327/)
+<sub><b>Open to meaningful projects and thoughtful collaborations.</b></sub>
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
-
-```
-> process finished with exit code 0
-> thanks for stopping by! ⭐ star a repo if you liked something
-```
-
-![Profile Views](https://komarev.com/ghpvc/?username=alenelias123&color=38BDF8&style=flat-square&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=alenelias123&color=22d3ee&style=for-the-badge&label=VISITORS)
 
 </div>
